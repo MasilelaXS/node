@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# cPanel specific files (not needed for Vercel)
+server.js
+.htaccess*
+.cpanelignore
+package-simple.json
